@@ -1,6 +1,6 @@
 # Sistem login sederhana
-username_benar = "admin"
-password_benar = "12345"
+username_benar = "JohnBattlefield"
+password_benar = "CoDisDead"
 
 percobaan = 0
 
